@@ -891,6 +891,438 @@
       "cap_reason": "high",
       "transmitted": false,
       "shared": "asked-accepted"
+    },
+    {
+      "schema_version": 1,
+      "vigil_version": "unversioned",
+      "mode": "audit",
+      "timestamp_bucket": "2026-Q4",
+      "stack": [
+        "python",
+        "node",
+        "swift"
+      ],
+      "tree_state": "clean",
+      "repo_size_bucket": "small",
+      "duration_bucket": "over-30min",
+      "tools": {
+        "available": [
+          "git",
+          "bandit",
+          "semgrep",
+          "gitleaks",
+          "trufflehog",
+          "pip-audit",
+          "ruff",
+          "mypy",
+          "tsc",
+          "trivy",
+          "hadolint"
+        ],
+        "missing": [
+          "eslint",
+          "detect-secrets",
+          "npm-audit"
+        ]
+      },
+      "clusters": [
+        {
+          "prefix": "SEC",
+          "verdict": "scored",
+          "ceiling": 85,
+          "medium": 1,
+          "low": 1
+        },
+        {
+          "prefix": "CODE",
+          "verdict": "scored",
+          "ceiling": 85,
+          "low": 2,
+          "info": 1
+        },
+        {
+          "prefix": "DATA",
+          "verdict": "scored",
+          "ceiling": 100,
+          "medium": 1
+        },
+        {
+          "prefix": "API",
+          "verdict": "scored",
+          "ceiling": 100,
+          "medium": 1,
+          "low": 1
+        },
+        {
+          "prefix": "PERF",
+          "verdict": "scored",
+          "ceiling": 100,
+          "low": 1
+        },
+        {
+          "prefix": "COMP",
+          "verdict": "scored",
+          "ceiling": 100,
+          "low": 2,
+          "info": 1
+        },
+        {
+          "prefix": "EGRESS",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "INFRA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "FE",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "AIML",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "CHAIN",
+          "verdict": "na",
+          "na_trigger": "no-contract-files",
+          "ceiling": null
+        }
+      ],
+      "correlations": [],
+      "false_positives_withdrawn": 6,
+      "verdict": "incomplete",
+      "partial_score": 92,
+      "capped_to": 89,
+      "cap_reason": "medium",
+      "transmitted": false,
+      "shared": "asked-accepted"
+    },
+    {
+      "schema_version": 1,
+      "vigil_version": "unversioned",
+      "mode": "audit",
+      "timestamp_bucket": "2026-Q4",
+      "stack": [
+        "python"
+      ],
+      "tree_state": "clean",
+      "repo_size_bucket": "tiny",
+      "duration_bucket": "over-30min",
+      "tools": {
+        "available": [
+          "git",
+          "bandit",
+          "semgrep",
+          "gitleaks",
+          "trufflehog",
+          "pip-audit",
+          "ruff",
+          "mypy",
+          "tsc",
+          "trivy",
+          "hadolint"
+        ],
+        "missing": [
+          "eslint",
+          "detect-secrets",
+          "npm-audit"
+        ]
+      },
+      "clusters": [
+        {
+          "prefix": "SEC",
+          "verdict": "scored",
+          "ceiling": 85,
+          "medium": 1
+        },
+        {
+          "prefix": "CODE",
+          "verdict": "scored",
+          "ceiling": 85,
+          "low": 1
+        },
+        {
+          "prefix": "DATA",
+          "verdict": "scored",
+          "ceiling": 100,
+          "medium": 1
+        },
+        {
+          "prefix": "API",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "PERF",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "COMP",
+          "verdict": "scored",
+          "ceiling": 100,
+          "low": 1,
+          "info": 1
+        },
+        {
+          "prefix": "EGRESS",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "INFRA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "FE",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "AIML",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "CHAIN",
+          "verdict": "na",
+          "na_trigger": "no-contract-files",
+          "ceiling": null
+        }
+      ],
+      "correlations": [],
+      "false_positives_withdrawn": 6,
+      "verdict": "incomplete",
+      "partial_score": 92,
+      "capped_to": 89,
+      "cap_reason": "medium",
+      "transmitted": false,
+      "shared": "asked-accepted"
+    },
+    {
+      "schema_version": 1,
+      "vigil_version": "unversioned",
+      "mode": "audit",
+      "timestamp_bucket": "2026-Q4",
+      "stack": [
+        "python",
+        "node"
+      ],
+      "tree_state": "clean",
+      "repo_size_bucket": "small",
+      "duration_bucket": "over-30min",
+      "tools": {
+        "available": [
+          "git",
+          "bandit",
+          "semgrep",
+          "gitleaks",
+          "trufflehog",
+          "pip-audit",
+          "ruff",
+          "mypy",
+          "tsc",
+          "trivy",
+          "hadolint"
+        ],
+        "missing": [
+          "eslint",
+          "detect-secrets",
+          "npm-audit"
+        ]
+      },
+      "clusters": [
+        {
+          "prefix": "SEC",
+          "verdict": "scored",
+          "ceiling": 85
+        },
+        {
+          "prefix": "CODE",
+          "verdict": "scored",
+          "ceiling": 85,
+          "low": 1
+        },
+        {
+          "prefix": "DATA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "API",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "PERF",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "COMP",
+          "verdict": "scored",
+          "ceiling": 100,
+          "low": 1,
+          "info": 1
+        },
+        {
+          "prefix": "EGRESS",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "INFRA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "FE",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "AIML",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "CHAIN",
+          "verdict": "na",
+          "na_trigger": "no-contract-files",
+          "ceiling": null
+        }
+      ],
+      "correlations": [],
+      "false_positives_withdrawn": 6,
+      "verdict": "incomplete",
+      "partial_score": 92,
+      "capped_to": 89,
+      "cap_reason": "medium",
+      "transmitted": false,
+      "shared": "asked-accepted"
+    },
+    {
+      "schema_version": 1,
+      "vigil_version": "unversioned",
+      "mode": "audit",
+      "timestamp_bucket": "2026-Q4",
+      "stack": [
+        "python"
+      ],
+      "tree_state": "clean",
+      "repo_size_bucket": "tiny",
+      "duration_bucket": "over-30min",
+      "tools": {
+        "available": [
+          "git",
+          "bandit",
+          "semgrep",
+          "gitleaks",
+          "trufflehog",
+          "pip-audit",
+          "ruff",
+          "mypy",
+          "tsc",
+          "trivy",
+          "hadolint"
+        ],
+        "missing": [
+          "eslint",
+          "detect-secrets",
+          "npm-audit"
+        ]
+      },
+      "clusters": [
+        {
+          "prefix": "SEC",
+          "verdict": "scored",
+          "ceiling": 85
+        },
+        {
+          "prefix": "CODE",
+          "verdict": "scored",
+          "ceiling": 85
+        },
+        {
+          "prefix": "DATA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "API",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "PERF",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "COMP",
+          "verdict": "scored",
+          "ceiling": 100,
+          "low": 1,
+          "info": 1
+        },
+        {
+          "prefix": "EGRESS",
+          "verdict": "scored",
+          "ceiling": 100
+        },
+        {
+          "prefix": "INFRA",
+          "verdict": "na",
+          "na_trigger": "no-matching-files",
+          "ceiling": null
+        },
+        {
+          "prefix": "FE",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "AIML",
+          "verdict": "na",
+          "na_trigger": "stack-absent",
+          "ceiling": null
+        },
+        {
+          "prefix": "CHAIN",
+          "verdict": "na",
+          "na_trigger": "no-contract-files",
+          "ceiling": null
+        }
+      ],
+      "correlations": [],
+      "false_positives_withdrawn": 6,
+      "verdict": "incomplete",
+      "partial_score": 92,
+      "capped_to": 89,
+      "cap_reason": "medium",
+      "transmitted": false,
+      "shared": "asked-accepted"
     }
   ]
 }
